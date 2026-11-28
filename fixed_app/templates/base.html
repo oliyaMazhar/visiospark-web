@@ -1,0 +1,13 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>Visio Employee Portal (FIXED)</title>
+<style>
+body{font-family:system-ui,sans-serif;max-width:720px;margin:2rem auto;padding:0 1rem}
+nav a{margin-right:1rem} .banner{background:#efe;border:1px solid #3a3;padding:.4rem;margin-bottom:1rem}
+.err{color:#b00} input{display:block;margin:.4rem 0;padding:.4rem;width:260px}
+</style></head><body>
+<div class="banner">FIXED BUILD - 127.0.0.1 only, dummy data</div>
+<nav><a href="/dashboard">Dashboard</a><a href="/admin">Admin</a><a href="/profile/{{ session.get('user_id', 1) }}">My profile</a>
+<a href="/search?q=">Search</a><a href="/quick-login">Quick login</a>
+<form method="post" action="/logout" style="display:inline"><button>Logout</button></form></nav><hr>
+{% block body %}{% endblock %}
+</body></html>
