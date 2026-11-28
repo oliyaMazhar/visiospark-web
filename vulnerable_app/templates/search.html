@@ -1,0 +1,7 @@
+{% extends "base.html" %}{% block body %}
+<h2>Search</h2>
+<form method="get" action="/search"><input name="q" value="">
+<button>Search</button></form>
+<p>Results for: {{ q|safe }}</p>
+<p>No results found.</p>
+{% endblock %}
