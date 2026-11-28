@@ -1,6 +1,17 @@
 {% extends "base.html" %}{% block body %}
-<h2>Profile #{{ u.id }}</h2>
-<p>Username: {{ u.username }}</p>
-<p>Name: {{ u.display_name }}</p>
-<p>Email: <span id="profile-email">{{ u.email }}</span></p>
+<div class="card">
+  <h2>👤 Profile #{{ u.id }}</h2>
+  <div class="profile-field">
+    <span class="pf-label">Username</span>
+    <span class="pf-value">{{ u.username }}</span>
+  </div>
+  <div class="profile-field">
+    <span class="pf-label">Display Name</span>
+    <span class="pf-value">{{ u.display_name }}</span>
+  </div>
+  <div class="profile-field">
+    <span class="pf-label">Email</span>
+    <span class="pf-value" id="profile-email">{{ u.email }}</span>
+  </div>
+</div>
 {% endblock %}

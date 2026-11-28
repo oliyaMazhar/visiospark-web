@@ -3,4 +3,7 @@ __pycache__/
 *.pyo
 .env
 *.db
+.venv/
+TESTING_GUIDE.md
 *.zip
+TESTING_GUIDES.md

@@ -1,8 +1,20 @@
 {% extends "base.html" %}{% block body %}
-<h2>Quick login</h2>
-{% if error %}<p class="err">{{ error }}</p>{% endif %}
-<form method="post">
-<input name="username" placeholder="username">
-<input name="password" type="password" placeholder="password">
-<button>Quick sign in</button></form>
+<div class="card" style="max-width: 400px; margin: 60px auto;">
+  <h2>⚡ Quick Login</h2>
+  {% if error %}<div class="alert-error">{{ error }}</div>{% endif %}
+  <form method="post">
+    <div class="form-group">
+      <label for="username">Username</label>
+      <input name="username" id="username" placeholder="Enter your username">
+    </div>
+    <div class="form-group">
+      <label for="password">Password</label>
+      <input name="password" id="password" type="password" placeholder="Enter your password">
+    </div>
+    <button class="btn-primary" style="width:100%">Quick sign in</button>
+  </form>
+  <p class="text-muted mt-2" style="text-align:center;">
+    Or use <a href="/login">Standard Login</a>
+  </p>
+</div>
 {% endblock %}

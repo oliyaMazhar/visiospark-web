@@ -1,7 +1,17 @@
 {% extends "base.html" %}{% block body %}
-<h2>Search</h2>
-<form method="get" action="/search"><input name="q" value="">
-<button>Search</button></form>
-<p>Results for: {{ q|safe }}</p>
-<p>No results found.</p>
+<div class="card">
+  <h2>🔍 Search</h2>
+  <form method="get" action="/search">
+    <div class="form-group" style="display:flex; gap:8px;">
+      <input name="q" value="" placeholder="Search employees..." style="flex:1;">
+      <button class="btn-primary">Search</button>
+    </div>
+  </form>
+  {% if q %}
+  <div class="search-results">
+    <p><strong>Results for:</strong> {{ q|safe }}</p>
+    <p class="text-muted">No results found.</p>
+  </div>
+  {% endif %}
+</div>
 {% endblock %}

@@ -1,3 +1,8 @@
-Flask>=3.0
-requests>=2.31
-Werkzeug>=3.0
+# Unified requirements for all three modules:
+#   vulnerable_app/  (Part A - Vulnerable portal)
+#   fixed_app/       (Part A - Secured portal)
+#   pentest_tool/    (Part B - Security testing tool)
+
+Flask>=3.0            # Web framework (all three modules)
+Werkzeug>=3.0         # Password hashing in fixed_app; Flask dependency
+requests>=2.31        # HTTP client for pentest_tool

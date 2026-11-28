@@ -1,4 +1,20 @@
 {% extends "base.html" %}{% block body %}
-<h2>Dashboard</h2>
-<p id="logged-in-marker">LOGGED IN AS: <b>{{ username }}</b> | ROLE: <b>{{ role }}</b> | ID: {{ user_id }}</p>
+<div class="card">
+  <h2>📊 Dashboard</h2>
+  <div class="info-row" id="logged-in-marker">
+    <div class="info-item">
+      <div class="label">Logged In As</div>
+      <div class="value">{{ username }}</div>
+    </div>
+    <div class="info-item">
+      <div class="label">Role</div>
+      <div class="value">{{ role }}</div>
+    </div>
+    <div class="info-item">
+      <div class="label">User ID</div>
+      <div class="value">{{ user_id }}</div>
+    </div>
+  </div>
+  <p class="text-muted mt-2">LOGGED IN AS: <b>{{ username }}</b> | ROLE: <b>{{ role }}</b> | ID: {{ user_id }}</p>
+</div>
 {% endblock %}

@@ -1,5 +1,9 @@
 {% extends "base.html" %}{% block body %}
-<h2>Admin Panel</h2>
-<p id="admin-marker">ADMIN-PANEL-ACCESS-GRANTED (viewed by {{ username }})</p>
-<p>Harmless demo panel. Nothing here changes any data.</p>
+<div class="card">
+  <h2>⚙️ Admin Panel</h2>
+  <div class="alert-success" id="admin-marker">
+    ADMIN-PANEL-ACCESS-GRANTED (viewed by {{ username }})
+  </div>
+  <p class="text-muted">Harmless demo panel. Nothing here changes any data.</p>
+</div>
 {% endblock %}
