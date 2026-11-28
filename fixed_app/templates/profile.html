@@ -1,0 +1,6 @@
+{% extends "base.html" %}{% block body %}
+<h2>Profile #{{ u.id }}</h2>
+<p>Username: {{ u.username }}</p>
+<p>Name: {{ u.display_name }}</p>
+<p>Email: <span id="profile-email">{{ u.email }}</span></p>
+{% endblock %}
